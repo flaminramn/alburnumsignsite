@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Canvas Poly-cotton Blend | Custom Cut Signs</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/product.css">
+</head>
+
+<body>
+
+<!-- HEADER / NAV -->
+ <div id="site-header"></div>
+
+<!-- PRODUCT HERO -->
+<section class="product-hero">
+  <div class="container product-grid">
+
+    <div class="product-image">
+      <img src="https://dl.dropbox.com/scl/fi/rmjeco9tvv5a5kymel170/canvas.jpg?rlkey=pmhyq5r6wq1sj2pc2iyikrwgs&st=gjpftw93&dl=0" alt="Canvas Poly-cotton Blend">
+    </div>
+
+    <div class="product-info">
+      <h1>Canvas Poly-cotton Blend</h1>
+
+      <div class="product-summary">
+
+  <p class="summary-text">
+    Canvas prints are produced on 11 oz poly-cotton blend canvas, designed for high-quality image reproduction and stretching over frames. This material delivers rich color, smooth texture, and consistent detail for photographic and artistic applications.
+
+The poly-cotton blend provides the flexibility needed for stretching while maintaining strength and shape. The surface supports sharp prints without glare, making it well suited for both close-view and large-format display.
+
+Canvas prints are ideal for:
+
+Landscape photography
+
+Portraits and family images
+
+Wall art and décor
+
+Event displays and galleries
+
+Business and office interiors
+
+This canvas material is best used indoors and is commonly stretched over wooden frames for a finished, professional presentation. It offers a classic look with long-lasting print quality when properly displayed.
+  </p>
+
+  <ul class="summary-features">
+    <li>Available in 11 oz poly-cotton blend</li>
+    <li>Landscapes, portraits, and otherimages</li>
+    <li>Ideal for photographic and artistic applications</li>
+    <li>Designed for stretching over frames</li>
+  </ul>
+
+  <p class="summary-note">
+  Intended for indoor use and best displayed stretched or framed.
+</p>
+
+</div>
+
+
+
+      <div class="product-actions">
+        <a href="builder.html?material=coroplast" class="btn-primary">
+          Build Custom Size
+        </a>
+
+        <a href="contact.html" class="btn-secondary">
+          Request Quote
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MATERIAL DETAILS -->
+<section class="product-details">
+  <div class="container">
+
+    <h2>Material Details</h2>
+
+    <table class="spec-table">
+      <tr>
+        <th>Material</th>
+        <td>11 oz Poly-Cotton Blend</td>
+        <td>65% Poly, 35% Cotton</td>
+      </tr>
+      <tr>
+        <th>Thickness</th>
+        <td>11 oz</td>
+      </tr>
+      <tr>
+        <th>Flexible</th>
+        <td>Gesso Finish</td>
+      </tr>
+      <tr>
+        <th>Use</th>
+        <td>Indoor use only</td>
+      </tr>
+      <tr>
+        <th>Sheet Size</th>
+        <td>Rolls</td>
+      </tr>
+    </table>
+
+  </div>
+</section>
+
+<!-- COMMON SIZES -->
+<section class="product-sizes">
+  <div class="container">
+
+    <h2>Common Sizes</h2>
+
+    <div class="size-grid">
+      <div class="size-card">By the square foot</div>
+      <div class="size-card">Custom Sizes Available</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- USE CASES -->
+<section class="product-uses">
+  <div class="container">
+
+    <h2>Common Uses</h2>
+
+    <ul>
+      <li>Wall art and décor</li>
+      <li>Event displays and galleries</li>
+      <li>Business and office interiors</li>
+      <li>Great For Stretching</li>
+    </ul>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="product-cta">
+  <div class="container">
+    <h2>Ready to build your sign?</h2>
+    <a href="builder.html?material=coroplast" class="btn-primary">
+      Start Custom Builder
+    </a>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script>
+fetch("partials/header.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-header").innerHTML = html;
+
+    // ✅ Attach dropdown behavior AFTER header loads
+    const toggle = document.getElementById("productsToggle");
+    const menu = document.getElementById("productsMenu");
+
+    if (toggle && menu) {
+      toggle.addEventListener("click", function () {
+        menu.classList.toggle("show");
+      });
+    }
+  });
+
+fetch("partials/footer.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-footer").innerHTML = html;
+  });
+</script>
+
+
+
+</body>
+</html>

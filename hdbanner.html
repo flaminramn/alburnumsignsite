@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>hdbanner | Custom Cut Signs</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/product.css">
+</head>
+
+<body>
+
+<!-- HEADER / NAV -->
+ <div id="site-header"></div>
+
+<!-- PRODUCT HERO -->
+<section class="product-hero">
+  <div class="container product-grid">
+
+    <div class="product-image">
+      <img src="https://dl.dropbox.com/scl/fi/1s8tmwac62cyjib1pbiky/hdbannerred.jpg?rlkey=f5urgf2fjs3bp296punqt19ko&st=csfib24o&dl=0" alt="Coroplast Sign">
+    </div>
+
+    <div class="product-info">
+      <h1>Stunningly Vibrant Vinyl Banners</h1>
+
+      <div class="product-summary">
+
+  <p class="summary-text">
+    HDBANNER vibrant vinyl banners are durable, high-impact banners designed for
+    indoor and outdoor use. They deliver bold color and reliable performance for
+    events, promotions, and school signage.
+  </p>
+
+  <ul class="summary-features">
+    <li>Available in 13 oz, 15 oz, and 18 oz weights</li>
+    <li>Indoor and outdoor use</li>
+    <li>Ideal for schools, sports, and events</li>
+    <li>Grommets and pole pockets available</li>
+  </ul>
+
+  <p class="summary-note">
+  Heavier weights provide better durability in outdoor and high-wind conditions.
+</p>
+
+
+</div>
+
+
+
+      <div class="product-actions">
+        <a href="builder.html?material=coroplast" class="btn-primary">
+          Build Custom Size
+        </a>
+
+        <a href="contact.html" class="btn-secondary">
+          Request Quote
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MATERIAL DETAILS -->
+<section class="product-details">
+  <div class="container">
+
+    <h2>Material Details</h2>
+
+    <table class="spec-table">
+      <tr>
+        <th>Material</th>
+        <td>Vibrant Vinyl</td>
+      </tr>
+      <tr>
+        <th>Thickness</th>
+        <td>13 oz, 15 oz, 18 oz</td>
+      </tr>
+      <tr>
+        <th>Flexible</th>
+        <td>Smooth matte</td>
+      </tr>
+      <tr>
+        <th>Use</th>
+        <td>Indoor and outdoor</td>
+      </tr>
+      <tr>
+        <th>Sheet Size</th>
+        <td></td>
+      </tr>
+    </table>
+
+  </div>
+</section>
+
+<!-- COMMON SIZES -->
+<section class="product-sizes">
+  <div class="container">
+
+    <h2>Common Sizes</h2>
+
+    <div class="size-grid">
+      <div class="size-card">12 by 18</div>
+      <div class="size-card">18 by 24</div>
+      <div class="size-card">24 by 36</div>
+      <div class="size-card">Custom Sizes Available</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- USE CASES -->
+<section class="product-uses">
+  <div class="container">
+
+    <h2>Common Uses</h2>
+
+    <ul>
+      <li>Banners</li>
+      <li>School sports and athletics</li>
+      <li>Retail</li>
+      <li>Indoor and outdoor use</li>
+    </ul>
+
+  </div>
+  <div class="container">
+
+    <h2>Options</h2>
+
+    <ul>
+      <li>Smooth Hot Welded edges</li>
+      <li>Grommets</li>
+      <li>Pole Pockets</li>
+      <li>Rope and Wind Slits Available</li>
+    </ul>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="product-cta">
+  <div class="container">
+    <h2>Ready to build your sign?</h2>
+    <a href="builder.html?material=coroplast" class="btn-primary">
+      Start Custom Builder
+    </a>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script>
+fetch("partials/header.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-header").innerHTML = html;
+
+    // ✅ Attach dropdown behavior AFTER header loads
+    const toggle = document.getElementById("productsToggle");
+    const menu = document.getElementById("productsMenu");
+
+    if (toggle && menu) {
+      toggle.addEventListener("click", function () {
+        menu.classList.toggle("show");
+      });
+    }
+  });
+
+fetch("partials/footer.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-footer").innerHTML = html;
+  });
+</script>
+
+
+
+</body>
+</html>

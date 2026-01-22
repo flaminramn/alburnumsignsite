@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>dryerase | Custom Cut Signs</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/product.css">
+</head>
+
+<body>
+
+<!-- HEADER / NAV -->
+ <div id="site-header"></div>
+
+<!-- PRODUCT HERO -->
+<section class="product-hero">
+  <div class="container product-grid">
+
+    <div class="product-image">
+      <img src="https://dl.dropbox.com/scl/fi/l9v7j1ekhizg9np29qqti/dryerase-edited.jpg?rlkey=l8oiv7qp8i4l3c741w8peiek8&st=zoai4jje&dl=0" alt="Dryerase">
+    </div>
+
+    <div class="product-info">
+      <h1>Stunningly Vibrant Dry Erase Boards</h1>
+
+      <div class="product-summary">
+
+  <p class="summary-text">
+    Dry erase boards serve writing and display tasks using erasable markers. You wipe ink off without residue when you use the right surface and cleaner.
+
+Summary
+Dry erase boards provide reusable writing space. Schools, hospitals, offices, shops, and homes use them daily. A single board replaces hundreds of paper sheets per year.
+  </p>
+
+  <ul class="summary-features">
+    <li>Adhesive Material with Dryerase Capability</li>
+    <li>Indoor and outdoor use</li>
+    <li>Ideal for schools, Hospitals and Office</li>
+    <li>Reduce Paper Waste</li>
+  </ul>
+
+  <p class="summary-note">
+  Boards replace paper usage by up to 90 percent in offices.
+</p>
+
+
+</div>
+
+
+
+      <div class="product-actions">
+        <a href="builder.html?material=coroplast" class="btn-primary">
+          Build Custom Size
+        </a>
+
+        <a href="contact.html" class="btn-secondary">
+          Request Quote
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MATERIAL DETAILS -->
+<section class="product-details">
+  <div class="container">
+
+    <h2>Material Details</h2>
+
+    <table class="spec-table">
+      <tr>
+        <th>Material</th>
+        <td>Adhesive Dry Erase</td>
+      </tr>
+      <tr>
+        <th>Thickness</th>
+        <td></td>
+      </tr>
+      <tr>
+        <th>Flexible</th>
+        <td>Smooth matte</td>
+      </tr>
+      <tr>
+        <th>Use</th>
+        <td>Indoor and outdoor</td>
+      </tr>
+      <tr>
+        <th>Sheet Size</th>
+        <td>Rolls</td>
+      </tr>
+    </table>
+
+  </div>
+</section>
+
+<!-- COMMON SIZES -->
+<section class="product-sizes">
+  <div class="container">
+
+    <h2>Common Sizes</h2>
+
+    <div class="size-grid">
+      <div class="size-card">Sold by sq/ft</div>
+      <div class="size-card">Custom Sizes Available</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- USE CASES -->
+<section class="product-uses">
+  <div class="container">
+
+    <h2>Common Uses</h2>
+
+    <ul>
+      <li>White Boards</li>
+      <li>Schools, hospitals, and offices</li>
+      <li>Retail</li>
+      <li>Indoor and outdoor use</li>
+    </ul>
+
+  </div>
+  <div class="container">
+
+    <h2>Options</h2>
+
+    <ul>
+     
+    </ul>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="product-cta">
+  <div class="container">
+    <h2>Ready to build your sign?</h2>
+    <a href="builder.html?material=coroplast" class="btn-primary">
+      Start Custom Builder
+    </a>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script>
+fetch("partials/header.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-header").innerHTML = html;
+
+    // ✅ Attach dropdown behavior AFTER header loads
+    const toggle = document.getElementById("productsToggle");
+    const menu = document.getElementById("productsMenu");
+
+    if (toggle && menu) {
+      toggle.addEventListener("click", function () {
+        menu.classList.toggle("show");
+      });
+    }
+  });
+
+fetch("partials/footer.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-footer").innerHTML = html;
+  });
+</script>
+
+
+
+</body>
+</html>

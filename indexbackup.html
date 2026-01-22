@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Custom Signs Cut to Size</title>
+
+  <link rel="stylesheet" href="css/base.css">
+</head>
+
+<body>
+
+<!-- HEADER / NAV -->
+ <div id="site-header"></div>
+
+<section class="hero">
+  <div class="container">
+    <h1>Custom Signs Made to Fit Your Needs</h1>
+  <div class="summary">
+
+  <h3>How Our Sign Materials Work</h3>
+
+  <p>
+     </p>
+  <h4>Rigid Materials</h4>
+  <p>
+   Rigid signs are produced from 4 ft × 8 ft panels. These panels can be cut into any size you need. The more of the panel you use, the more economical the order becomes, since unused space creates waste. This option works best for custom sizes, multiple signs, and efficient panel layouts.
+  </p>
+
+  <h4>Flexible Materials</h4>
+  <p>
+    Flexible materials are supplied in roll form and sold by the linear foot. You choose the width and the exact length you need. This makes flexible products ideal for banners, wraps, and large graphics where continuous sizing is required.
+  </p>
+
+  <h4>Handheld Products</h4>
+  <p>
+    <ul>
+      <li>16 pt paper signs sized at 18 in × 28 in</li>
+      <li>Aluminum hard cards sized 2 in × 3.5 in, sold in sets of 55 cards</li>
+    </ul>
+  </p>
+
+  <h4>Adhesive Materials</h4>
+  <p>
+    Adhesive products are sold by the square foot and supplied from rolls. They can be cut to custom sizes and are commonly used for vehicle graphics, storefront windows, and one-way window signage, similar to commercial print wraps.
+  </p>
+
+  <h4>Magnetic Signs</h4>
+  <p>
+    Vehicle magnets are available in standard pre-cut sizes. Custom sizes can also be produced and are sold by the square foot, allowing flexibility for unique vehicle layouts.
+  </p>
+
+</div>
+
+
+    <a href="builder.html" class="btn-primary">
+      Start Your Rigid Material Layout
+    </a>
+  </div>
+</section>
+
+<section class="home-products">
+  <div class="container">
+    <h2>Sign Materials</h2>
+
+    <div class="category-grid">
+
+      <!-- RIGID -->
+      <div class="category-card dropdown">
+        <span class="category-title">Rigid Materials</span>
+        <div class="dropdown-menu">
+          <a href="coroplast.html">Coroplast</a>
+          <a href="foamcore.html">Foamcore</a>
+          <a href="pvc.html">PVC</a>
+          <a href="polystyrene.html">Polystyrene</a>
+          <a href="aluminum.html">Aluminum</a>
+          <a href="polyair.html">Polyair</a>
+          <a href="jbond.html">Jbond</a>
+        </div>
+      </div>
+
+      <!-- FLEXIBLE -->
+      <div class="category-card dropdown">
+        <span class="category-title">Flexible</span>
+        <div class="dropdown-menu">
+          <a href="banner.html">Vinyl Banners</a>
+          <a href="mesh.html">Mesh Banners</a>
+          <a href="canvas.html">Canvas</a>
+          <a href="backlight.html">Backlit Signs</a>
+        </div>
+      </div>
+
+      <!-- HANDHELD -->
+      <div class="category-card dropdown">
+        <span class="category-title">Handheld</span>
+        <div class="dropdown-menu">
+          <a href="poster.html">Poster Paper</a>
+          <a href="hardcards.html">Aluminum Hard Cards</a>
+        </div>
+      </div>
+
+      <!-- ADHESIVE -->
+      <div class="category-card dropdown">
+        <span class="category-title">Adhesive</span>
+        <div class="dropdown-menu">
+          <a href="windowvinyl.html">Window Vinyl</a>
+          <a href="adhesivevinyl.html">Vehicle Wraps</a>
+          <a href="dryerase.html">Dry Erase</a>
+        </div>
+      </div>
+
+      <!-- MAGNETS -->
+      <div class="category-card dropdown">
+        <span class="category-title">Magnets</span>
+        <div class="dropdown-menu">
+          <a href="vehiclemagnets.html">Vehicle Magnets</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="home-builder">
+  <div class="container">
+    <h2>See How Many Signs Fit</h2>
+    <p>
+      Use our visual builder to see sheet usage before you order.
+    </p>
+
+    <a href="builder.html" class="btn-secondary">
+      Open Builder
+    </a>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script>
+fetch("partials/header.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-header").innerHTML = html;
+
+    // ✅ Attach dropdown behavior AFTER header loads
+    const toggle = document.getElementById("productsToggle");
+    const menu = document.getElementById("productsMenu");
+
+    if (toggle && menu) {
+      toggle.addEventListener("click", function () {
+        menu.classList.toggle("show");
+      });
+    }
+  });
+
+fetch("partials/footer.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-footer").innerHTML = html;
+  });
+</script>
+
+
+
+
+</body>
+</html>

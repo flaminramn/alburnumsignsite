@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <head>
+  <title>Custom Sign Builder</title>
+  <link rel="stylesheet" href="builder.css">
+</head>
+
+
+  
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Custom Sign Size Builder</h1>
+  <div class="subtitle">
+    Enter your sizes to see how many signs fit on a 48 × 96 sheet.
+  </div>
+
+  <div class="builder">
+
+    <!-- LEFT COLUMN -->
+    <div class="panel">
+
+      <h3>Material</h3>
+
+      <label>Material Type</label>
+      <select id="materialInput">
+        <option value="coroplast-4">Coroplast 4mm</option>
+        <option value="coroplast-10">Coroplast 10mm</option>
+        <option value="pvc-3">PVC 3mm</option>
+        <option value="pvc-6">PVC 6mm</option>
+        <option value="aluminum-04">Aluminum 0.04 in</option>
+        <option value="aluminum-08">Aluminum 0.08 in</option>
+      </select>
+
+      <h3 style="margin-top:20px;">Add Size</h3>
+
+      <label>Width (in)</label>
+      <input id="widthInput" type="number">
+
+      <label>Height (in)</label>
+      <input id="heightInput" type="number">
+
+      <label>Quantity</label>
+      <input id="qtyInput" type="number" value="1">
+
+      <button id="addBtn">Add Size</button>
+
+      <h3 style="margin-top:20px;">Added Sizes</h3>
+      <div id="sizeList" class="size-list"></div>
+
+      <label style="margin-top:20px;">Notes</label>
+      <textarea id="jobNotes" rows="3"></textarea>
+
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="panel">
+
+      <label>Sheet</label>
+      <select id="sheetSelect"></select>
+
+      <canvas id="cutCanvas" width="480" height="960"></canvas>
+
+      <div id="summary" class="summary">
+        No layout yet
+      </div>
+
+      <div class="actions">
+        <button id="pdfBtn">Export PDF</button>
+        <button id="printBtn">Print</button>
+        <button id="emailBtn">Email</button>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+  // Your existing JS logic goes here
+  // generateLayout()
+  // updateUI()
+  // drawSheet()
+  // addBtn handler
+  // pdf / print / email handlers
+</script>
+
+</body>
+</html>

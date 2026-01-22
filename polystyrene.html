@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Coroplast Signs | Custom Cut Signs</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/product.css">
+</head>
+
+<body>
+
+<!-- HEADER / NAV -->
+ <div id="site-header"></div>
+
+<!-- PRODUCT HERO -->
+<section class="product-hero">
+  <div class="container product-grid">
+
+    <div class="product-image">
+      <img src="https://dl.dropbox.com/scl/fi/xrwl2lrn5eif5ssx2y5nt/polystyrene.jpg?rlkey=iexsloovrtzseg1ewfne7yd8p&st=tm0rmi5g&dl=0" alt="Polystyrene Sign">
+    </div>
+
+    <div class="product-info">
+      <h1>Polystyrene Signs</h1>
+
+      <div class="product-summary">
+
+  <p class="summary-text">
+    Polystyrene signs are lightweight, flexible signs made with a 0.03 inch thickness and a smooth surface designed for high-quality printing. This material offers a clean appearance while remaining easy to handle and install.
+
+The thin, rigid profile makes polystyrene well suited for flat display applications where minimal thickness and weight are important. The smooth finish supports sharp graphics and clear text for close-view use.
+
+Polystyrene signage is ideal for:
+
+Rigid posters
+
+Menus and price boards
+
+Indoor and outdoor displays
+
+Temporary promotional signage
+
+Retail and point-of-sale applications
+
+Polystyrene provides good durability for short-term and medium-term use while maintaining flexibility for mounting on flat surfaces. It is a practical option for customers who need a professional look without the thickness or weight of heavier materials.
+  </p>
+
+  <ul class="summary-features">
+    <li>Available in 0.03 inch thickness</li>
+    <li>Indoor and outdoor use</li>
+    <li>Ideal for rigid posters, menus, and retail displays</li>
+    <li>Lightweight and easy to handle</li>
+  </ul>
+
+  <p class="summary-note">
+  Best used for flat mounting where a thin, smooth display is needed.
+</p>
+
+
+</div>
+
+
+
+      <div class="product-actions">
+        <a href="builder.html?material=coroplast" class="btn-primary">
+          Build Custom Size
+        </a>
+
+        <a href="contact.html" class="btn-secondary">
+          Request Quote
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MATERIAL DETAILS -->
+<section class="product-details">
+  <div class="container">
+
+    <h2>Material Details</h2>
+
+    <table class="spec-table">
+      <tr>
+        <th>Material</th>
+        <td>Polystyrene</td>
+      </tr>
+      <tr>
+        <th>Thickness</th>
+        <td>0.03 inch</td>
+      </tr>
+      <tr>
+        <th>Flexible</th>
+        <td>Smooth matte</td>
+      </tr>
+      <tr>
+        <th>Use</th>
+        <td>Indoor and outdoor</td>
+      </tr>
+      <tr>
+        <th>Sheet Size</th>
+        <td></td>
+      </tr>
+    </table>
+
+  </div>
+</section>
+
+<!-- COMMON SIZES -->
+<section class="product-sizes">
+  <div class="container">
+
+    <h2>Common Sizes</h2>
+
+    <div class="size-grid">
+      <div class="size-card">12 by 18</div>
+      <div class="size-card">18 by 24</div>
+      <div class="size-card">24 by 36</div>
+      <div class="size-card">Custom Sizes Available</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- USE CASES -->
+<section class="product-uses">
+  <div class="container">
+
+    <h2>Common Uses</h2>
+
+    <ul>
+      <li>Rigid posters</li>
+      <li>Menus and price boards</li>
+      <li>Indoor and outdoor displays</li>
+      <li>Temporary promotional signage</li>
+      <li>Retail and point-of-sale applications</li>
+    </ul>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="product-cta">
+  <div class="container">
+    <h2>Ready to build your sign?</h2>
+    <a href="builder.html?material=coroplast" class="btn-primary">
+      Start Custom Builder
+    </a>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script>
+fetch("partials/header.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-header").innerHTML = html;
+
+    // ✅ Attach dropdown behavior AFTER header loads
+    const toggle = document.getElementById("productsToggle");
+    const menu = document.getElementById("productsMenu");
+
+    if (toggle && menu) {
+      toggle.addEventListener("click", function () {
+        menu.classList.toggle("show");
+      });
+    }
+  });
+
+fetch("partials/footer.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-footer").innerHTML = html;
+  });
+</script>
+
+
+
+</body>
+</html>

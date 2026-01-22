@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Adhesive Vinyl Signs | Custom Cut Signs</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/product.css">
+</head>
+
+<body>
+
+<!-- HEADER / NAV -->
+ <div id="site-header"></div>
+
+<!-- PRODUCT HERO -->
+<section class="product-hero">
+  <div class="container product-grid">
+
+    <div class="product-image">
+      <img src="https://dl.dropbox.com/scl/fi/lu9fkeh17i425gd326sxi/wraps-edited.jpg?rlkey=cguf5yxtb3mjzxdijx440o4q7&st=5krb5xw2&dl=0" alt="Vibrant Vinyl Banners">
+    </div>
+
+    <div class="product-info">
+      <h1>Adhesive Vinyl Material</h1>
+
+      <div class="product-summary">
+
+  <p class="summary-text">
+    Adhesive vinyl is a flexible, pressure-sensitive material designed for smooth surface applications such as windows, vehicles, doors, and panels. It provides strong adhesion while allowing clean removal when properly installed, making it suitable for both temporary and semi-permanent graphics.
+
+This material is available in one-way or dual-view configurations, allowing graphics to be visible from the outside while maintaining visibility from the inside. 50/50 and 70/30 visibility options balance image coverage with light transmission, depending on the application and viewing needs.
+
+Adhesive vinyl supports high-resolution printing with consistent color and sharp detail. It can be contour cut or shape cut to match custom designs, logos, and lettering for a clean, professional finish.</p>
+
+  <ul class="Common Uses">
+    <li>Vehicle window and door graphics</li>
+    <li>Fleet branding and commercial advertising</li>
+    <li>Storefront windows and glass doors</li>
+    <li>One-way window signage and privacy graphics</li>
+    <li>Promotional and informational displays</li>
+    <li>Temporary or semi-permanent installations</li>
+  </ul>
+
+  <p class="summary-note">
+ This material is best suited for smooth, clean surfaces and applications where flexibility, visibility, and professional appearance are required.
+</p>
+
+
+</div>
+
+
+
+      <div class="product-actions">
+        <a href="builder.html?material=coroplast" class="btn-primary">
+          Build Custom Size
+        </a>
+
+        <a href="contact.html" class="btn-secondary">
+          Request Quote
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MATERIAL DETAILS -->
+<section class="product-details">
+  <div class="container">
+
+    <h2>Material Details</h2>
+
+    <table class="spec-table">
+      <tr>
+        <th>Material</th>
+        <td>3M Print Wrap Film IJ180CV3</td>
+      </tr>
+      <tr>
+        <th>Thickness</th>
+        <td>2 mil</td>
+      </tr>
+      <tr>
+        <th>Flexible</th>
+        <td>Smooth matte</td>
+      </tr>
+      <tr>
+        <th>Use</th>
+        <td>Indoor and outdoor</td>
+      </tr>
+      <tr>
+        <th>Sheet Size</th>
+        <td>54 in by 150 ft</td>
+      </tr>
+    </table>
+
+  </div>
+</section>
+
+<!-- COMMON SIZES -->
+<section class="product-sizes">
+  <div class="container">
+
+    <h2>Common Sizes</h2>
+
+    <div class="size-grid">
+      <div class="size-card">Custom Sizes Available</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- USE CASES -->
+<section class="product-uses">
+  <div class="container">
+
+
+  <h2>Options</h2>
+
+    <ul>
+      <li>Single-sided</li>
+      <li>Contour/shape Cut</li>
+      <li>Gloss Laminate</li>
+    </ul>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="product-cta">
+  <div class="container">
+    <h2>Ready to build your sign?</h2>
+    <a href="builder.html?material=coroplast" class="btn-primary">
+      Start Custom Builder
+    </a>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script>
+fetch("partials/header.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-header").innerHTML = html;
+
+    // ✅ Attach dropdown behavior AFTER header loads
+    const toggle = document.getElementById("productsToggle");
+    const menu = document.getElementById("productsMenu");
+
+    if (toggle && menu) {
+      toggle.addEventListener("click", function () {
+        menu.classList.toggle("show");
+      });
+    }
+  });
+
+fetch("partials/footer.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-footer").innerHTML = html;
+  });
+</script>
+
+
+
+</body>
+</html>

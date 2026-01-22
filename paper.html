@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>16pt Paper | Custom Cut Signs</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/product.css">
+</head>
+
+<body>
+
+<!-- HEADER / NAV -->
+ <div id="site-header"></div>
+
+<!-- PRODUCT HERO -->
+<section class="product-hero">
+  <div class="container product-grid">
+
+    <div class="product-image">
+      <img src="https://dl.dropbox.com/scl/fi/sgz0745itk7hv8legpgo4/poster.jpg?rlkey=nhsk7uy7j4nxtd8zr1h4thitk&st=6qgs2a73&dl=0" alt="Poster Paper">
+    </div>
+
+    <div class="product-info">
+      <h1>16 pt Paper</h1>
+
+      <div class="product-summary">
+
+  <p class="summary-text">
+    16 pt paper prints are produced on 180 GSM paper with a 6.34 oz weight and 8 mil thickness, designed for high-quality indoor, short-term display. The bright white base and smooth satin finish deliver sharp graphics, accurate color, and excellent readability.
+
+This paper is well suited for close-view applications where image clarity and color consistency are important. The satin finish reduces glare while maintaining a clean, professional appearance.
+
+16 pt paper is ideal for:
+Indoor posters and announcements
+
+UV coated and water-resistant
+
+Sharp and vibrant Quality
+
+Presentations and informational graphics
+
+Short-term indoor applications
+
+Available in multiple sizes and printed single/double-sided, 16 pt paper offers a cost-effective solution for temporary signage where durability beyond indoor use is not required.
+  </p>
+
+  <ul class="summary-features">
+    <li>16 pt thickness</li>
+    <li>Indoor use only</li>
+    <li>Ideal for schools, sports, and events</li>
+    <li></li>
+  </ul>
+
+  <p class="summary-note">
+  Intended for indoor, short-term use only.
+</p>
+
+
+</div>
+
+
+
+      <div class="product-actions">
+        <a href="builder.html?material=paper" class="btn-primary">
+          Build Custom Size
+        </a>
+
+        <a href="contact.html" class="btn-secondary">
+          Request Quote
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MATERIAL DETAILS -->
+<section class="product-details">
+  <div class="container">
+
+    <h2>Material Details</h2>
+
+    <table class="spec-table">
+      <tr>
+        <th>Material</th>
+        <td>16 pt Paper</td>
+      </tr>
+      <tr>
+        <th>Thickness</th>
+        <td>16 pt</td>
+      </tr>
+      <tr>
+        <th>Flexible</th>
+        <td>Smooth matte</td>
+      </tr>
+      <tr>
+        <th>Use</th>
+        <td>Indoor use only</td>
+      </tr>
+      <tr>
+        <th>Sheet Size</th>
+        <td></td>
+      </tr>
+    </table>
+
+  </div>
+</section>
+
+<!-- COMMON SIZES -->
+<section class="product-sizes">
+  <div class="container">
+
+    <h2>Common Sizes</h2>
+
+    <div class="size-grid">
+      <div class="size-card">2in by 3.5in Business Cards</div>
+      <div class="size-card">4in by 6in Postcards</div>
+      <div class="size-card">5in by 7in Postcards</div>
+      <div class="size-card">6in by 9in Postcards</div>
+      <div class="size-card">4in by 9in Rack Cards</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- USE CASES -->
+<section class="product-uses">
+  <div class="container">
+
+    <h2>Common Uses</h2>
+
+    <ul>
+      <li>Business Cards</li>
+      <li>Postcards</li>
+      <li>Rack Cards</li>
+      <li>Indoor use only</li>
+    </ul>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="product-cta">
+  <div class="container">
+    <h2>Ready to build your sign?</h2>
+    <a href="builder.html?material=coroplast" class="btn-primary">
+      Start Custom Builder
+    </a>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script>
+fetch("partials/header.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-header").innerHTML = html;
+
+    // ✅ Attach dropdown behavior AFTER header loads
+    const toggle = document.getElementById("productsToggle");
+    const menu = document.getElementById("productsMenu");
+
+    if (toggle && menu) {
+      toggle.addEventListener("click", function () {
+        menu.classList.toggle("show");
+      });
+    }
+  });
+
+fetch("partials/footer.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-footer").innerHTML = html;
+  });
+</script>
+
+
+
+</body>
+</html>

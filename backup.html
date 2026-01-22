@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sign Size Calculator</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    .section { margin-bottom: 20px; }
+    label { display: block; margin-top: 10px; }
+    canvas { border: 1px solid #000; }
+  </style>
+</head>
+<body>
+
+  <h1>Custom Sign Layout</h1>
+
+  <div class="section">
+    <h3><label>Material</label>
+<select id="materialInput">
+  <option value="coroplast-4">Coroplast 4mm</option>
+  <option value="coroplast-10">Coroplast 10mm</option>
+  <option value="pvc-3">PVC 3mm</option>
+  <option value="pvc-6">PVC 6mm</option>
+  <option value="foamcore-5">Foamcore 5mm</option>
+  <option value="aluminum-1">Aluminum 1mm</option>
+  <option value="aluminum-2">Aluminum 2mm</option>
+  <option value="polyair-4">Polyair 4mm</option>
+  <option value="jbond-3">Jbond 3mm</option>
+  <option value="jbond-6">Jbond 6mm</option>
+</select>
+</h3>
+    <label>Width (in)</label>
+    <input id="widthInput" type="number">
+
+    <label>Height (in)</label>
+    <input id="heightInput" type="number">
+
+    <label>Quantity</label>
+    <input id="qtyInput" type="number" value="1">
+
+    <button id="addBtn">Add</button>
+  </div>
+
+  <div class="section">
+    <h3>Sheet Summary</h3>
+    <div id="summary"></div>
+  </div>
+
+  <div class="section">
+    <label for="sheetSelect">Sheet</label>
+    <select id="sheetSelect"></select>
+  </div>
+
+  <div class="section">
+    <canvas id="cutCanvas" width="480" height="960"></canvas>
+  </div>
+
+<script>
+const SHEET_WIDTH = 48;
+const SHEET_HEIGHT = 96;
+const KERF = 0;
+const SCALE = 10;
+
+let signs = [];
+
+function generateCutLayout(signs) {
+  signs.sort((a, b) => b.height - a.height);
+
+  let sheets = [];
+  let rows = [];
+  
+  sheets.push([]);
+  rows.push([]);
+
+  let sheetIndex = 0;
+  let x = 0;
+  let y = 0;
+  let rowHeight = 0;
+
+  signs.forEach(sign => {
+    for (let i = 0; i < sign.qty; i++) {
+
+      if (x + sign.width > SHEET_WIDTH) {
+        rows[sheetIndex].push({
+          y: y,
+          height: rowHeight,
+          usedWidth: x
+        });
+        x = 0;
+        y = y + rowHeight + KERF;
+        rowHeight = 0;
+      }
+
+      if (y + sign.height > SHEET_HEIGHT) {
+        sheetIndex++;
+        sheets.push([]);
+        rows.push([]);
+        x = 0;
+        y = 0;
+        rowHeight = 0;
+      }
+
+      sheets[sheetIndex].push({
+        x,
+        y,
+        width: sign.width,
+        height: sign.height,
+        material: sign.material
+      });
+
+      x += sign.width + KERF;
+      rowHeight = Math.max(rowHeight, sign.height);
+    }
+  });
+
+  rows[sheetIndex].push({
+    y: y,
+    height: rowHeight,
+    usedWidth: x
+  });
+
+  return {
+  sheets: sheets,
+  rows: rows
+};
+}
+
+
+function calculateWaste(sheet) {
+  const sheetArea = SHEET_WIDTH * SHEET_HEIGHT;
+  let used = 0;
+
+  sheet.forEach(p => {
+    used += p.width * p.height;
+  });
+
+  const waste = sheetArea - used;
+  return ((waste / sheetArea) * 100).toFixed(2);
+}
+
+function updateUI(result) {
+  var select = document.getElementById("sheetSelect");
+  var summary = document.getElementById("summary");
+
+  select.innerHTML = "";
+
+  for (var i = 0; i < result.sheets.length; i++) {
+    var option = document.createElement("option");
+    option.value = i;
+    option.textContent = "Sheet " + (i + 1);
+    select.appendChild(option);
+  }
+  console.log("Sheet options:", select.options.length);
+
+  select.onchange = function () {
+    var index = parseInt(this.value, 10);
+    drawSheet(result.sheets[index], result.rows[index]);
+    summary.textContent = "Waste " + calculateWaste(result.sheets[index]) + " percent";
+  };
+
+  drawSheet(result.sheets[0], result.rows[0]);
+  summary.textContent = "Waste " + calculateWaste(result.sheets[0]) + " percent";
+}
+
+
+document.getElementById("addBtn").onclick = function () {
+  var w = parseFloat(document.getElementById("widthInput").value);
+  var h = parseFloat(document.getElementById("heightInput").value);
+  var q = parseInt(document.getElementById("qtyInput").value, 10);
+
+  if (!w || !h || !q) return;
+
+  var m = document.getElementById("materialInput").value;
+
+signs.push({
+  width: w,
+  height: h,
+  qty: q,
+  material: m
+});
+
+  var result = generateCutLayout(signs.slice());
+updateUI(result);
+
+};
+
+function drawSheet(sheet, rows) {
+  var canvas = document.getElementById("cutCanvas");
+  var ctx = canvas.getContext("2d");
+  var SCALE = 10;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ctx.strokeRect(0, 0, 48 * SCALE, 96 * SCALE);
+
+  sheet.forEach(function (part) {
+    ctx.fillStyle = "#d0e6ff";
+    ctx.fillRect(
+      part.x * SCALE,
+      part.y * SCALE,
+      part.width * SCALE,
+      part.height * SCALE
+    );
+    ctx.strokeRect(
+      part.x * SCALE,
+      part.y * SCALE,
+      part.width * SCALE,
+      part.height * SCALE
+    );
+  });
+
+  ctx.fillStyle = "rgba(255,0,0,0.15)";
+  rows.forEach(function (row) {
+    var wasteWidth = 48 - row.usedWidth;
+    if (wasteWidth > 0) {
+      ctx.fillRect(
+        row.usedWidth * SCALE,
+        row.y * SCALE,
+        wasteWidth * SCALE,
+        row.height * SCALE
+      );
+    }
+  });
+}
+
+
+
+</script>
+
+</body>
+</html>

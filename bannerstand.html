@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Roll Up Stand | Custom Cut Signs</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/product.css">
+</head>
+
+<body>
+
+<!-- HEADER / NAV -->
+ <div id="site-header"></div>
+
+<!-- PRODUCT HERO -->
+<section class="product-hero">
+  <div class="container product-grid">
+
+    <div class="product-image">
+      <img src="https://dl.dropbox.com/scl/fi/pon5w7aw6z9z98zq4ebdn/rollupstand-edited.jpeg?rlkey=gsw6w1x9eds32q2rpwzo24724&st=g68nqplj&dl=0" alt="Roll Up Stand">
+    </div>
+
+    <div class="product-info">
+      <h1>Roll Up Stand</h1>
+
+      <div class="product-summary">
+
+  <p class="summary-text">
+    Roll Up Stands are portable, retractable banner stands ideal for trade shows, events, and retail displays. They provide a professional presentation and are easy to set up and transport.
+  </p>
+
+  <ul class="summary-features">
+    <li>Portable and retractable design</li>
+    <li>Indoor use</li>
+    <li>8 mil no Edge Curl Material</li>
+    <li>Easy to set up and take down</li>
+  </ul>
+
+  <p class="summary-note">
+  The design lets you set up or take down the banner in minutes.
+</p>
+
+
+</div>
+
+
+
+      <div class="product-actions">
+        <a href="builder.html?material=coroplast" class="btn-primary">
+          Build Custom Size
+        </a>
+
+        <a href="contact.html" class="btn-secondary">
+          Request Quote
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MATERIAL DETAILS -->
+<section class="product-details">
+  <div class="container">
+
+    <h2>Material Details</h2>
+
+    <table class="spec-table">
+      <tr>
+        <th>Material</th>
+        <td>Vibrant Vinyl</td>
+      </tr>
+      <tr>
+        <th>Thickness</th>
+        <td>13 oz, 15 oz, 18 oz</td>
+      </tr>
+      <tr>
+        <th>Flexible</th>
+        <td>Smooth matte</td>
+      </tr>
+      <tr>
+        <th>Use</th>
+        <td>Indoor and outdoor</td>
+      </tr>
+      <tr>
+        <th>Sheet Size</th>
+        <td></td>
+      </tr>
+    </table>
+
+  </div>
+</section>
+
+<!-- COMMON SIZES -->
+<section class="product-sizes">
+  <div class="container">
+
+    <h2>Common Sizes</h2>
+
+    <div class="size-grid">
+      <div class="size-card">12 by 18</div>
+      <div class="size-card">18 by 24</div>
+      <div class="size-card">24 by 36</div>
+      <div class="size-card">Custom Sizes Available</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- USE CASES -->
+<section class="product-uses">
+  <div class="container">
+
+    <h2>Common Uses</h2>
+
+    <ul>
+      <li>Banners</li>
+      <li>School sports and athletics</li>
+      <li>Retail</li>
+      <li>Indoor and outdoor use</li>
+    </ul>
+
+  </div>
+  <div class="container">
+
+    <h2>Options</h2>
+
+    <ul>
+      <li>Smooth Hot Welded edges</li>
+      <li>Grommets</li>
+      <li>Pole Pockets</li>
+      <li>Rope and Wind Slits Available</li>
+    </ul>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="product-cta">
+  <div class="container">
+    <h2>Ready to build your sign?</h2>
+    <a href="builder.html?material=coroplast" class="btn-primary">
+      Start Custom Builder
+    </a>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script>
+fetch("partials/header.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-header").innerHTML = html;
+
+    // ✅ Attach dropdown behavior AFTER header loads
+    const toggle = document.getElementById("productsToggle");
+    const menu = document.getElementById("productsMenu");
+
+    if (toggle && menu) {
+      toggle.addEventListener("click", function () {
+        menu.classList.toggle("show");
+      });
+    }
+  });
+
+fetch("partials/footer.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-footer").innerHTML = html;
+  });
+</script>
+
+
+
+</body>
+</html>

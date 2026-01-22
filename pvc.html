@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PVC Signs | Custom Cut Signs</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/product.css">
+</head>
+
+<body>
+
+<!-- HEADER / NAV -->
+ <div id="site-header"></div>
+
+<!-- PRODUCT HERO -->
+<section class="product-hero">
+  <div class="container product-grid">
+
+    <div class="product-image">
+      <img src="https://dl.dropbox.com/scl/fi/56xqoww9ihkec0dw5l1ey/pvc.jpg?rlkey=pcfr6yoo3tud5awyp0mds66qq&st=lhsg6oc8&dl=0" alt="PVC Sign">
+    </div>
+
+    <div class="product-info">
+      <h1>PVC Signs</h1>
+
+      <div class="product-summary">
+
+  <p class="summary-text">
+    PVC plastic signs are rigid, smooth-surface signs designed for both indoor and outdoor display. This material offers a clean, professional appearance with reliable durability across a wide range of applications.
+
+Available in 3mm and 6mm thicknesses, PVC plastic provides flexibility based on size and usage. The thinner option works well for standard displays, while the thicker option adds rigidity for larger formats and higher exposure environments.
+
+PVC plastic signage is ideal for:
+
+Indoor and outdoor displays
+
+Business and storefront signage
+
+Directional and informational signs
+
+Event and promotional signage
+
+Wall-mounted and stand-mounted applications
+
+The smooth surface allows for high-quality printing with consistent color and sharp detail. PVC plastic resists moisture and warping, making it a dependable choice for customers who need a durable, polished sign without the weight of metal.
+  </p>
+
+  <ul class="summary-features">
+    <li>Available in 3mm and 6mm thicknesses</li>
+    <li>Indoor and outdoor use</li>
+    <li>Ideal for business, storefronts, and events</li>
+    <li>Resistant to moisture and warping</li>
+  </ul>
+
+  <p class="summary-note">
+  Good balance of durability and weight for indoor and outdoor applications.
+</p>
+
+
+</div>
+
+
+
+      <div class="product-actions">
+        <a href="builder.html?material=coroplast" class="btn-primary">
+          Build Custom Size
+        </a>
+
+        <a href="contact.html" class="btn-secondary">
+          Request Quote
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MATERIAL DETAILS -->
+<section class="product-details">
+  <div class="container">
+
+    <h2>Material Details</h2>
+
+    <table class="spec-table">
+      <tr>
+        <th>Material</th>
+        <td>PVC Plastic</td>
+      </tr>
+      <tr>
+        <th>Thickness</th>
+        <td>3mm and 6mm</td>
+      </tr>
+      <tr>
+        <th>Rigid</th>
+        <td>Smooth Finish</td>
+      </tr>
+      <tr>
+        <th>Use</th>
+        <td>Indoor and outdoor</td>
+      </tr>
+      <tr>
+        <th>Sheet Size</th>
+        <td></td>
+      </tr>
+    </table>
+
+  </div>
+</section>
+
+<!-- COMMON SIZES -->
+<section class="product-sizes">
+  <div class="container">
+
+    <h2>Common Sizes</h2>
+
+    <div class="size-grid">
+      <div class="size-card">12 by 18</div>
+      <div class="size-card">18 by 24</div>
+      <div class="size-card">24 by 36</div>
+      <div class="size-card">Custom Sizes Available</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- USE CASES -->
+<section class="product-uses">
+  <div class="container">
+
+    <h2>Common Uses</h2>
+
+    <ul>
+      <li>Indoor and outdoor displays</li>
+      <li>Business and storefront signage</li>
+      <li>Directional and informational signs</li>
+      <li>Event and promotional signage</li>
+      <li>Wall-mounted and stand-mounted applications</li>
+    </ul>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="product-cta">
+  <div class="container">
+    <h2>Ready to build your sign?</h2>
+    <a href="builder.html?material=coroplast" class="btn-primary">
+      Start Custom Builder
+    </a>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script>
+fetch("partials/header.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-header").innerHTML = html;
+
+    // ✅ Attach dropdown behavior AFTER header loads
+    const toggle = document.getElementById("productsToggle");
+    const menu = document.getElementById("productsMenu");
+
+    if (toggle && menu) {
+      toggle.addEventListener("click", function () {
+        menu.classList.toggle("show");
+      });
+    }
+  });
+
+fetch("partials/footer.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-footer").innerHTML = html;
+  });
+</script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Backlit Signs | Custom Cut Signs</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/product.css">
+</head>
+
+<body>
+
+<!-- HEADER / NAV -->
+ <div id="site-header"></div>
+
+<!-- PRODUCT HERO -->
+<section class="product-hero">
+  <div class="container product-grid">
+
+    <div class="product-image">
+      <img src="https://dl.dropbox.com/scl/fi/s6xmyjrsywulwbbiracpv/backlite.jpg?rlkey=zjmi5d3zb8zzvu0hmh2oq0cf4&st=myg7bmnk&dl=0" alt="Backlit Sign">
+    </div>
+
+    <div class="product-info">
+      <h1>Backlit Signs</h1>
+
+      <div class="product-summary">
+
+  <p class="summary-text">
+    Backlit polycarbonate is a flexible, matte white material designed for
+    illuminated and high-visibility applications. At 0.01 inch thickness,
+    it provides an effective balance of light diffusion, durability, and
+    flexibility for indoor and outdoor use.
+  </p>
+
+  <p class="summary-text">
+    The matte white surface helps evenly diffuse light, reducing hot spots
+    and improving visibility when used with backlighting. Polycarbonate is
+    known for its impact resistance, strength, and UV stability, allowing it
+    to perform reliably in demanding environments.
+  </p>
+
+  <p class="summary-text">
+    Backlit polycarbonate is commonly used for:
+  </p>
+
+  <ul class="summary-features">
+    <li>Illuminated signage such as light boxes, panels, and menu boards</li>
+    <li>Outdoor signage requiring weather resistance and long service life</li>
+    <li>Retail and merchandise displays with even light distribution</li>
+    <li>Equipment and enclosure panels requiring impact resistance</li>
+    <li>Robotics and fabricated components where lightweight strength is important</li>
+  </ul>
+
+  <p class="summary-note">
+    Best used in applications requiring even backlighting and durable,
+    lightweight material performance.
+  </p>
+
+</div>
+
+
+
+  <ul class="summary-features">
+    <li>.01in Polycarbonate</li>
+    <li>Indoor and outdoor use</li>
+    <li>Sign Frames and Light Boxes</li>
+    <li>Flexible, Matte White Finish</li>
+  </ul>
+
+    <div class="product-actions">
+        <a href="builder.html?material=backlit" class="btn-primary">
+          Build Custom Size
+        </a>
+
+        <a href="contact.html" class="btn-secondary">
+          Request Quote
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MATERIAL DETAILS -->
+<section class="product-details">
+  <div class="container">
+
+    <h2>Material Details</h2>
+
+    <table class="spec-table">
+      <tr>
+        <th>Material</th>
+        <td>Backlit Sign Material</td>
+      </tr>
+      <tr>
+        <th>Thickness</th>
+        <td>.01 inch</td>
+      </tr>
+      <tr>
+        <th>Flexible</th>
+        <td>Smooth matte</td>
+      </tr>
+      <tr>
+        <th>Use</th>
+        <td>Indoor and outdoor</td>
+      </tr>
+      <tr>
+        <th>Sheet Size</th>
+        <td></td>
+      </tr>
+    </table>
+
+  </div>
+</section>
+
+<!-- COMMON SIZES -->
+<section class="product-sizes">
+  <div class="container">
+
+    <h2>Common Sizes</h2>
+
+    <div class="size-grid">>
+      <div class="size-card">By the Square Foot</div>
+      <div class="size-card">Custom Sizes Available</div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CTA -->
+<section class="product-cta">
+  <div class="container">
+    <h2>Ready to build your sign?</h2>
+    <a href="builder.html?material=coroplast" class="btn-primary">
+      Start Custom Builder
+    </a>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script>
+fetch("partials/header.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-header").innerHTML = html;
+
+    // ✅ Attach dropdown behavior AFTER header loads
+    const toggle = document.getElementById("productsToggle");
+    const menu = document.getElementById("productsMenu");
+
+    if (toggle && menu) {
+      toggle.addEventListener("click", function () {
+        menu.classList.toggle("show");
+      });
+    }
+  });
+
+fetch("partials/footer.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-footer").innerHTML = html;
+  });
+</script>
+
+
+
+</body>
+</html>

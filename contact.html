@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Aluminum Metal Signage | Custom Cut Signs</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/product.css">
+</head>
+
+<body>
+
+<!-- HEADER / NAV -->
+ <div id="site-header"></div>
+
+
+<section class="contact-section">
+  <div class="container">
+    <h1>Contact</h1>
+    <p>Send your project details. Include material, size, quantity, and indoor or outdoor use.</p>
+
+    <form id="contactForm" action="#" method="post" novalidate>
+      <div class="field">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" required />
+        <div class="error" id="err-name"></div>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required />
+        <div class="error" id="err-email"></div>
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone (optional)</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" />
+        <div class="error" id="err-phone"></div>
+      </div>
+
+      <div class="field">
+        <label for="topic">What do you need?</label>
+        <select id="topic" name="topic" required>
+          <option value="">Select one</option>
+          <option value="quote">Request a quote</option>
+          <option value="material">Material question</option>
+          <option value="builder">Custom Builder help</option>
+          <option value="order">Order question</option>
+          <option value="other">Other</option>
+        </select>
+        <div class="error" id="err-topic"></div>
+      </div>
+
+      <div class="field">
+        <label for="material">Material (optional)</label>
+        <select id="material" name="material">
+          <option value="">Select one</option>
+          <option value="coroplast-4">Coroplast 4mm</option>
+          <option value="coroplast-10">Coroplast 10mm</option>
+          <option value="foamcore">Foamcore 3/16</option>
+          <option value="pvc-3">PVC 3mm</option>
+          <option value="pvc-6">PVC 6mm</option>
+          <option value="polystyrene">Polystyrene 0.03</option>
+          <option value="aluminum-004">Aluminum 0.04</option>
+          <option value="aluminum-008">Aluminum 0.08</option>
+          <option value="polyair">Polyair 4mm</option>
+          <option value="jbond">Jbond 3mm</option>
+          <option value="banner">Vinyl Banner</option>
+          <option value="mesh">Mesh Banner</option>
+          <option value="canvas">Canvas</option>
+          <option value="poster">Poster Paper</option>
+          <option value="adhesive">Adhesive Vinyl</option>
+          <option value="magnet">Vehicle Magnets</option>
+        </select>
+      </div>
+
+      <div class="field two-col">
+        <div>
+          <label for="size">Size (optional)</label>
+          <input id="size" name="size" type="text" placeholder="Example: 24 x 36 inches" />
+        </div>
+        <div>
+          <label for="qty">Quantity (optional)</label>
+          <input id="qty" name="qty" type="number" min="1" step="1" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="use">Use (optional)</label>
+        <select id="use" name="use">
+          <option value="">Select one</option>
+          <option value="indoor">Indoor</option>
+          <option value="outdoor">Outdoor</option>
+          <option value="both">Indoor and outdoor</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="6"
+          required
+          placeholder="Include material, size, quantity, and where the sign will be used."
+        ></textarea>
+        <div class="error" id="err-message"></div>
+      </div>
+
+      <button type="submit" class="btn-primary">Send Message</button>
+
+      <div class="form-status" id="formStatus"></div>
+    </form>
+  </div>
+</section>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const topic = document.getElementById("topic").value;
+  const material = document.getElementById("material").value;
+  const size = document.getElementById("size").value.trim();
+  const qty = document.getElementById("qty").value;
+  const use = document.getElementById("use").value;
+  const message = document.getElementById("message").value.trim();
+
+  if (!name || !email || !topic || message.length < 20) {
+    alert("Fill out name, email, topic, and add more detail.");
+    return;
+  }
+
+  let body =
+    "Name: " + name + "\n" +
+    "Email: " + email + "\n" +
+    "Phone: " + phone + "\n\n" +
+    "Topic: " + topic + "\n" +
+    "Material: " + material + "\n" +
+    "Size: " + size + "\n" +
+    "Quantity: " + qty + "\n" +
+    "Use: " + use + "\n\n" +
+    "Message:\n" + message;
+
+  const subject = encodeURIComponent("New Contact Form Submission");
+  const content = encodeURIComponent(body);
+
+  window.location.href =
+    "mailto:info@alburnum.com?subject=" + subject + "&body=" + content;
+});
+</script>
+
+<div id="site-footer"></div>
+
+<script>
+fetch("partials/header.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-header").innerHTML = html;
+
+    // ✅ Attach dropdown behavior AFTER header loads
+    const toggle = document.getElementById("productsToggle");
+    const menu = document.getElementById("productsMenu");
+
+    if (toggle && menu) {
+      toggle.addEventListener("click", function () {
+        menu.classList.toggle("show");
+      });
+    }
+  });
+
+fetch("partials/footer.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-footer").innerHTML = html;
+  });
+</script>
+
+
+</body>
+</html>

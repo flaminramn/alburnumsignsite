@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Aluminum Hard Cards | Business Cards</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/product.css">
+</head>
+
+<body>
+
+<!-- HEADER / NAV -->
+ <div id="site-header"></div>
+
+<!-- PRODUCT HERO -->
+<section class="product-hero">
+  <div class="container product-grid">
+
+    <div class="product-image">
+      <img src="https://dl.dropbox.com/scl/fi/5h0ayk4k2vilhszf5850q/harcards.jpg?rlkey=53zl2eevzxow6ei8bvyv13kzv&st=jc5dy2ux&dl=0" alt="Aluminum Hard Cards">
+    </div>
+
+    <div class="product-info">
+      <h1>Stunning Aluminum Hard Cards</h1>
+
+      <div class="product-summary">
+
+  <p class="summary-text">
+    Aluminum hard cards are premium business cards made from 0.04 inch aluminum, designed for durability and a modern, professional appearance. These cards offer a rigid, lightweight alternative to traditional paper cards while delivering long-lasting performance.
+
+The aluminum surface supports high-quality printing with sharp detail and bold color. Cards are available single-sided or double-sided and finished with a UV gloss coating to enhance durability and visual impact.
+
+Aluminum hard cards are ideal for:
+
+Business and professional networking
+
+Premium branding and marketing
+
+Trade shows and events
+
+Durable contact cards that stand out
+
+Long-term use without wear or damage
+
+These cards resist bending, tearing, and moisture, making them a strong choice for customers who want a distinctive, long-lasting impression.
+  </p>
+
+  <ul class="summary-features">
+    <li>Made from 0.04 inch aluminum</li>
+    <li>UV gloss coating for durability</li>
+    <li>Single-sided or double-sided printing</li>
+    <li>Rigid and lightweight</li>
+  </ul>
+
+  <p class="summary-note">
+  Durable alternative to paper cards, designed for long-term use.
+</p>
+
+</div>
+
+
+
+      <div class="product-actions">
+        <a href="builder.html?material=coroplast" class="btn-primary">
+          Build Custom Size
+        </a>
+
+        <a href="contact.html" class="btn-secondary">
+          Request Quote
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MATERIAL DETAILS -->
+<section class="product-details">
+  <div class="container">
+
+    <h2>Material Details</h2>
+
+    <table class="spec-table">
+      <tr>
+        <th>Material</th>
+        <td>Aluminum</td>
+      </tr>
+      <tr>
+        <th>Thickness</th>
+        <td>0.04 inch</td>
+      </tr>
+      <tr>
+        <th>Flexible</th>
+        <td>Rigid and lightweight</td>
+      </tr>
+      <tr>
+        <th>Use</th>
+        <td>Indoor and outdoor</td>
+      </tr>
+      <tr>
+        <th>Sheet Size</th>
+        <td></td>
+      </tr>
+    </table>
+
+  </div>
+</section>
+
+<!-- COMMON SIZES -->
+<section class="product-sizes">
+  <div class="container">
+
+    <h2>Common Sizes</h2>
+
+    <div class="size-grid">
+      <div class="size-card">2in by 3.5in</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- USE CASES -->
+<section class="product-uses">
+  <div class="container">
+
+    <h2>Common Uses</h2>
+
+    <ul>
+      <li>Business and professional networking</li>
+      <li>Premium branding and marketing</li>
+      <li>Trade shows and events</li>
+      <li>Durable contact cards that stand out</li>
+      <li>Long-term use without wear or damage</li>
+    </ul>
+
+  </div>
+  <div class="container">
+
+    <h2>Options</h2>
+
+    <ul>
+      <li>Smooth edges</li>
+      <li>UV gloss coating</li>
+      <li>Single-sided or double-sided printing</li>
+      <li>Rigid and lightweight</li>
+    </ul>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="product-cta">
+  <div class="container">
+    <h2>Ready to build your sign?</h2>
+    <a href="builder.html?material=coroplast" class="btn-primary">
+      Start Custom Builder
+    </a>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script>
+fetch("partials/header.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-header").innerHTML = html;
+
+    // ✅ Attach dropdown behavior AFTER header loads
+    const toggle = document.getElementById("productsToggle");
+    const menu = document.getElementById("productsMenu");
+
+    if (toggle && menu) {
+      toggle.addEventListener("click", function () {
+        menu.classList.toggle("show");
+      });
+    }
+  });
+
+fetch("partials/footer.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-footer").innerHTML = html;
+  });
+</script>
+
+
+
+</body>
+</html>

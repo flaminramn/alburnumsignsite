@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>hdbanner | Custom Cut Signs</title>
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/product.css">
+</head>
+
+<body>
+
+<!-- HEADER / NAV -->
+ <div id="site-header"></div>
+
+<!-- PRODUCT HERO -->
+<section class="product-hero">
+  <div class="container product-grid">
+
+    <div class="product-image">
+      <img src="https://dl.dropbox.com/scl/fi/j9633g1wyp1wtsyg0np4o/perforayedvinyl.jpg?rlkey=zsjd0128v09bgkxzbnkacjylm&st=zvfjmcqj&dl=0" alt="dual-view Window Sign">
+    </div>
+
+    <div class="product-info">
+      <h1>Stunningly Vibrant Vinyl Banners</h1>
+
+      <div class="product-summary">
+
+  <p class="summary-text">
+    Second surface perforated vinyl is a specialty adhesive film designed to be installed on the inside of window glass while displaying graphics outward. The perforated pattern allows people inside to see out while maintaining strong visual impact from the exterior. This makes it ideal for storefront windows, doors, and glass panels where visibility and branding matter at the same time.
+
+The material installs on the second surface of the glass, which protects the print from weather, cleaning, and vandalism. This extends print life and keeps graphics looking consistent over time. Visibility options such as 50/50 or 70/30 control the balance between image density and interior visibility.
+
+Second surface perforated vinyl works best for short- to medium-term promotions and permanent storefront branding where durability and clean appearance are required.
+  </p>
+
+  <ul class="summary-features">
+    <li>Installed on the inside of glass</li>
+    <li>Exterior-facing printed image</li>
+    <li>One-way visibility from inside</li>
+    <li>Perforation options control light and visibility</li>
+    <li>Protected from weather and abrasion</li>
+  </ul>
+
+  <p class="summary-note">
+  Heavier weights provide better durability in outdoor and high-wind conditions.
+</p>
+
+
+</div>
+
+
+
+      <div class="product-actions">
+        <a href="builder.html?material=coroplast" class="btn-primary">
+          Build Custom Size
+        </a>
+
+        <a href="contact.html" class="btn-secondary">
+          Request Quote
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- MATERIAL DETAILS -->
+<section class="product-details">
+  <div class="container">
+
+    <h2>Material Details</h2>
+
+    <table class="spec-table">
+      <tr>
+        <th>Material</th>
+        <td>Adhesive Vinyl</td>
+      </tr>
+      <tr>
+        <th>Thickness</th>
+        <td>50/50 or 70/30 Visibility</td>
+      </tr>
+      <tr>
+        <th>Flexible</th>
+        <td></td>
+      </tr>
+      <tr>
+        <th>Use</th>
+        <td>Indoor and outdoor</td>
+      </tr>
+      <tr>
+        <th>Sheet Size</th>
+        <td>Rolls</td>
+      </tr>
+    </table>
+
+  </div>
+</section>
+
+<!-- COMMON SIZES -->
+<section class="product-sizes">
+  <div class="container">
+
+    <h2>Common Sizes</h2>
+
+    <div class="size-grid">
+      <div class="size-card">By the square foot</div>
+      <div class="size-card">Custom Sizes Available</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- USE CASES -->
+<section class="product-uses">
+  <div class="container">
+
+    <h2>Common Uses</h2>
+
+    <ul>
+      <li>Storefront window graphics viewed from outside</li>
+      <li>Retail promotions and seasonal advertising</li>
+      <li>Business branding on glass doors and windows</li>
+      <li>Office and commercial glass panels</li>
+        <li>Mall storefronts and interior-facing glass</li>
+        <li>Vehicle and building windows where interior protection is needed</li>
+    </ul>
+
+  </div>
+  <div class="container">
+
+    <h2>Options</h2>
+
+    <ul>
+      <li>Contour/shape Cut</li>
+      
+    </ul>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="product-cta">
+  <div class="container">
+    <h2>Ready to build your sign?</h2>
+    <a href="builder.html?material=coroplast" class="btn-primary">
+      Start Custom Builder
+    </a>
+  </div>
+</section>
+
+<div id="site-footer"></div>
+
+<script>
+fetch("partials/header.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-header").innerHTML = html;
+
+    // ✅ Attach dropdown behavior AFTER header loads
+    const toggle = document.getElementById("productsToggle");
+    const menu = document.getElementById("productsMenu");
+
+    if (toggle && menu) {
+      toggle.addEventListener("click", function () {
+        menu.classList.toggle("show");
+      });
+    }
+  });
+
+fetch("partials/footer.html")
+  .then(r => r.text())
+  .then(html => {
+    document.getElementById("site-footer").innerHTML = html;
+  });
+</script>
+
+
+
+</body>
+</html>
